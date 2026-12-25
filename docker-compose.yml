@@ -1,0 +1,7 @@
+services:
+  hueforge-local:
+    build: .
+    container_name: hueforge-local
+    restart: unless-stopped
+    ports:
+      - "8505:8501"
